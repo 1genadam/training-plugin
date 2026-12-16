@@ -1,8 +1,8 @@
 {
   "name": "training",
   "displayName": "Training",
-  "version": "1.0.1",
-  "description": "Strength training reference: how to set up and perform an exercise, the muscles it works, common mistakes, safety notes, home or gym substitutions, and what gym and home equipment is for. Read-only general reference; no personal or medical advice.",
+  "version": "1.0.2",
+  "description": "Fitness and workout reference for strength training. Look up how to set up and perform a gym or home exercise, the muscles it works, common mistakes and safety notes. Find home or gym substitutions, learn what a piece of equipment is for, and get a general weekly strength plan for no equipment, home or gym. No sign-in. General reference only; not personal or medical advice. It does not save or track workouts.",
   "author": {
     "name": "Arnold Training App",
     "url": "https://arnoldtrainingapp.com"
